@@ -20,6 +20,7 @@ export const getEvents = () => api.get('/events')
 export const getUpcomingEvents = () => api.get('/events/upcoming')
 export const getInfluencers = () => api.get('/influencers')
 export const getPortfolio = () => api.get('/portfolio')
+export const getPortfolioPerformance = () => api.get('/portfolio/performance')
 export const getInsights = (params) => api.get('/insights', { params })
 export const getDashboard = () => api.get('/dashboard')
 
